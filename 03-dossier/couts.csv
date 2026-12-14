@@ -1,0 +1,12 @@
+Poste,Configuration retenue,Lancement (USD/mois),Fin d'année (USD/mois),Commentaire
+"CDN et protection (CloudFront, WAF)","CloudFront pay-as-you-go 1,5 To + 30 M requêtes ; WAF WebACL avec rules managées + rate limit",141,393,"Comparer avec le forfait Pro 15 USD/mois (WAF inclus) : à arbitrer après mesure"
+"Calcul (EC2 / Auto Scaling, EBS)","2 x t4g.medium en base, jusqu'à 8 en pointe, 20 Go gp3 par instance",35,210,"Graviton : -20 % environ ; Savings Plans après 3 mois de mesure"
+"Répartition (ALB)","ALB internet-facing, 2 AZ, LCU faibles",22,30,"Poste peu sensible à la croissance"
+"Réseau (NAT Gateway, transferts)","1 NAT Gateway + transfert sortant ; endpoint gateway S3 à ajouter",78,135,"Le NAT est le piège classique : facturé à l'heure + au Go"
+"Base de données (RDS, stockage, sauvegardes)","db.t4g.medium 20 Go, mono-AZ au lancement, Multi-AZ en fin d'année, PITR",35,75,"Le passage Multi-AZ double le coût calcul mais pas le stockage"
+"Stockage objet (S3)","100 Go puis 300 Go, Intelligent-Tiering pour les photos froides",4,8,"SSE-S3 inclus ; ajouter KMS si exigence de clé gérée"
+"Identité, messagerie, emails","Cognito 20 k MAU (50 k gratuits), SES 100 k emails, SNS événements",10,160,"Le poste qui croît le plus vite avec les utilisateurs connectés"
+"Supervision et sécurité (CloudWatch, CloudTrail, GuardDuty)","4 alarmes, dashboard, logs 30 j, CloudTrail, GuardDuty",17,30,"Réduire la rétention des logs pour économiser"
+"Sauvegarde et reprise","AWS Backup + snapshots RDS, 1 test de restauration par mois",5,10,"Le coût du test est Mostly main-d'oeuvre, pas AWS"
+"Support AWS","Support Developer (réponse < 12 h)",29,29,"Passer en Business (100 USD) uniquement si contractuellement requis"
+"TOTAL",,376,1080,"Annualisé : environ 6 000 USD la première année, très loin du budget de 50 000 USD"

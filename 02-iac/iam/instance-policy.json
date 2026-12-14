@@ -1,0 +1,53 @@
+{
+  "Version": "2012-10-17",
+  "Id": "AfricaShopInstancePolicy",
+  "Statement": [
+    {
+      "Sid": "ReadDatabaseSecretOnly",
+      "Effect": "Allow",
+      "Action": [
+        "secretsmanager:GetSecretValue",
+        "secretsmanager:DescribeSecret"
+      ],
+      "Resource": "arn:aws:secretsmanager:eu-west-3:111122223333:secret:rds!db-africashop-*"
+    },
+    {
+      "Sid": "WriteProductPhotosOnly",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject",
+        "s3:GetObject"
+      ],
+      "Resource": "arn:aws:s3:::africashop-<groupe>-media/products/*"
+    },
+    {
+      "Sid": "ListBucketForPresign",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::africashop-<groupe>-media",
+      "Condition": {
+        "StringLike": {
+          "s3:prefix": "products/*"
+        }
+      }
+    },
+    {
+      "Sid": "PublishOrderEventsOnly",
+      "Effect": "Allow",
+      "Action": "sns:Publish",
+      "Resource": "arn:aws:sns:eu-west-3:111122223333:africashop-orders-*"
+    },
+    {
+      "Sid": "DenyBucketDeletion",
+      "Effect": "Deny",
+      "Action": [
+        "s3:DeleteBucket",
+        "s3:DeleteObject"
+      ],
+      "Resource": [
+        "arn:aws:s3:::africashop-<groupe>-media",
+        "arn:aws:s3:::africashop-<groupe>-media/*"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  { "ParameterKey": "ProjectName", "ParameterValue": "africashop" },
+  { "ParameterKey": "Owner", "ParameterValue": "Groupe-AfricaShop" },
+  { "ParameterKey": "ArtifactsBucket", "ParameterValue": "africashop-groupe-africashop-artifacts" },
+  { "ParameterKey": "InstanceType", "ParameterValue": "t4g.medium" },
+  { "ParameterKey": "DBInstanceClass", "ParameterValue": "db.t4g.medium" },
+  { "ParameterKey": "DBMultiAZ", "ParameterValue": "true" },
+  { "ParameterKey": "EnableWaf", "ParameterValue": "true" },
+  { "ParameterKey": "EnableSns", "ParameterValue": "true" },
+  { "ParameterKey": "MinSize", "ParameterValue": "2" },
+  { "ParameterKey": "MaxSize", "ParameterValue": "12" },
+  { "ParameterKey": "DesiredCapacity", "ParameterValue": "2" },
+  { "ParameterKey": "LabInstanceProfile", "ParameterValue": "LabInstanceProfile" }
+]

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+.venv/
+venv/
+
+# Archives et artefacts générés
+*.zip
+*.tar.gz
+dist/
+build/
+
+# Secrets et configuration AWS (ne jamais committer)
+.env
+.env.*
+*.pem
+*.key
+.aws/
+credentials
+config
+
+# Résultats de test et logs
+resultats*
+*.log
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

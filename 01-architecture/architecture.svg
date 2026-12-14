@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker></defs>
+<rect width="1600" height="980" fill="#ffffff"/>
+<text x="40" y="42" font-family="Segoe UI,Arial" font-size="26" font-weight="bold" fill="#263238">AfricaShop — architecture cible (M1)</text>
+<text x="40" y="68" font-family="Segoe UI,Arial" font-size="14" fill="#546E7A">Flux numérotés 1 à 6 · deux AZ · L3 : RDS mono-AZ, WAF désactivé</text>
+<rect x="40" y="90" width="160" height="62" rx="10" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="120.0" y="113.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">Utilisateurs</text>
+<text x="120.0" y="129.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">(mobile / web)</text>
+<rect x="250" y="90" width="250" height="62" rx="10" fill="#F8BBD0" stroke="#880E4F" stroke-width="2"/>
+<text x="375.0" y="113.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">CloudFront + WAF</text>
+<text x="375.0" y="129.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">HTTPS · cache · rate-limit</text>
+<rect x="250" y="300" width="200" height="62" rx="10" fill="#C8E6C9" stroke="#1B5E20" stroke-width="2"/>
+<text x="350.0" y="323.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">S3 frontend</text>
+<text x="350.0" y="339.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">(bucket privé, OAC)</text>
+<rect x="250" y="430" width="200" height="62" rx="10" fill="#C8E6C9" stroke="#1B5E20" stroke-width="2"/>
+<text x="350.0" y="453.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">S3 photos</text>
+<text x="350.0" y="469.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">(URL pré-signée 5 min)</text>
+<rect x="100" y="190" width="1320" height="650" rx="10" fill="#E3F2FD" stroke="#1565C0" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="760.0" y="515.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#263238">VPC 10.0.0.0/16 — eu-west-3 (lab : us-east-1)</text>
+<rect x="150" y="240" width="150" height="56" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="225.0" y="260.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">NAT Gateway</text>
+<text x="225.0" y="276.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">sortie contrôlée</text>
+<rect x="520" y="235" width="430" height="58" rx="10" fill="#E1F5FE" stroke="#0277BD" stroke-width="2"/>
+<text x="735.0" y="256.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">ALB public</text>
+<text x="735.0" y="272.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">10.0.1.0/24 + 10.0.2.0/24</text>
+<rect x="300" y="390" width="260" height="76" rx="10" fill="#FFE0B2" stroke="#E65100" stroke-width="2"/>
+<text x="430.0" y="412.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">ASG — AZ a</text>
+<text x="430.0" y="428.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">10.0.11.0/24</text>
+<text x="430.0" y="444.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">t4g.medium · IMDSv2</text>
+<rect x="900" y="390" width="260" height="76" rx="10" fill="#FFE0B2" stroke="#E65100" stroke-width="2"/>
+<text x="1030.0" y="412.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">ASG — AZ b</text>
+<text x="1030.0" y="428.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">10.0.12.0/24</text>
+<text x="1030.0" y="444.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">t4g.medium · IMDSv2</text>
+<rect x="520" y="550" width="430" height="82" rx="10" fill="#C8E6C9" stroke="#1B5E20" stroke-width="2"/>
+<text x="735.0" y="575.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">RDS PostgreSQL Multi-AZ</text>
+<text x="735.0" y="591.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">10.0.21.0/24 + 10.0.22.0/24</text>
+<text x="735.0" y="607.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">chiffré · PITR 7 j</text>
+<rect x="1470" y="370" width="120" height="62" rx="10" fill="#F8BBD0" stroke="#880E4F" stroke-width="2"/>
+<text x="1530.0" y="393.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">Secrets</text>
+<text x="1530.0" y="409.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">Manager</text>
+<rect x="1470" y="480" width="120" height="76" rx="10" fill="#FFF9C4" stroke="#F9A825" stroke-width="2"/>
+<text x="1530.0" y="502.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">CloudWatch</text>
+<text x="1530.0" y="518.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">4 alarmes +</text>
+<text x="1530.0" y="534.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">dashboard</text>
+<rect x="1470" y="600" width="120" height="76" rx="10" fill="#EDE7F6" stroke="#5E35B1" stroke-width="2"/>
+<text x="1530.0" y="622.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" font-weight="bold" fill="#263238">SNS</text>
+<text x="1530.0" y="638.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">événements</text>
+<text x="1530.0" y="654.0" text-anchor="middle" font-family="Segoe UI,Arial" font-size="13" fill="#263238">commande</text>
+<path d="M 200 121 L 250 121" fill="none" stroke="#5E35B1" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="256" y="115.0" font-family="Segoe UI,Arial" font-size="11" fill="#5E35B1">1 · HTTPS</text>
+<path d="M 375 152 L 300 190 L 350 300" fill="none" stroke="#1B5E20" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="306" y="184" font-family="Segoe UI,Arial" font-size="11" fill="#1B5E20">2 · OAC (pages)</text>
+<path d="M 375 152 L 360 190 L 360 400 L 350 430" fill="none" stroke="#1B5E20" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="366" y="394" font-family="Segoe UI,Arial" font-size="11" fill="#1B5E20">3 · /media/*</text>
+<path d="M 500 121 L 510 190 L 730 190 L 520 264" fill="none" stroke="#0277BD" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="736" y="184" font-family="Segoe UI,Arial" font-size="11" fill="#0277BD">4 · /api/*</text>
+<path d="M 520 264 L 560 428" fill="none" stroke="#0277BD" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="566" y="422.0" font-family="Segoe UI,Arial" font-size="11" fill="#0277BD">ALB → 8080</text>
+<path d="M 950 264 L 900 428" fill="none" stroke="#0277BD" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="906" y="422.0" font-family="Segoe UI,Arial" font-size="11" fill="#0277BD">ALB → 8080</text>
+<path d="M 560 428 L 520 591" fill="none" stroke="#1B5E20" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="526" y="585.0" font-family="Segoe UI,Arial" font-size="11" fill="#1B5E20">5 · PostgreSQL 5432</text>
+<path d="M 900 428 L 950 591" fill="none" stroke="#1B5E20" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="956" y="585.0" font-family="Segoe UI,Arial" font-size="11" fill="#1B5E20">5 · PostgreSQL 5432</text>
+<path d="M 560 428 L 1290 420 L 1470 401" fill="none" stroke="#880E4F" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1296" y="414" font-family="Segoe UI,Arial" font-size="11" fill="#880E4F">6 · secret DB</text>
+<path d="M 300 428 L 230 420 L 450 461" fill="none" stroke="#1B5E20" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="236" y="414" font-family="Segoe UI,Arial" font-size="11" fill="#1B5E20">PUT direct</text>
+<path d="M 560 428 L 1290 470 L 1470 518" fill="none" stroke="#F9A825" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1296" y="464" font-family="Segoe UI,Arial" font-size="11" fill="#F9A825">métriques</text>
+<path d="M 950 591 L 1290 590 L 1470 518" fill="none" stroke="#F9A825" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1296" y="584" font-family="Segoe UI,Arial" font-size="11" fill="#F9A825">CPU / PITR</text>
+<path d="M 560 428 L 1290 640 L 1470 638" fill="none" stroke="#5E35B1" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1296" y="634" font-family="Segoe UI,Arial" font-size="11" fill="#5E35B1">CommandeValidée</text>
+</svg>
