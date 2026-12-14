@@ -1,4 +1,4 @@
-# AfricaShop — Dossier d'architecture AWS
+# TP Africashop RSIM1 - Dossier d'architecture AWS
 
 **Groupe :** Groupe-AfricaShop  **Rôles :** architecte / sécurité / coûts / exploitation  
 **Parcours :** L3 Cloud Foundations ou M1 Cloud Architecting  

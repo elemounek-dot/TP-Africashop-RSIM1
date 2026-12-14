@@ -1,4 +1,4 @@
-# AfricaShop — livrables du projet (L3 / M1)
+# TP Africashop RSIM1 - livrables du projet (L3 / M1)
 
 Ce dossier contient les quatre livrables demandés dans le brief :
 
